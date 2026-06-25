@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+joblib
+huggingface-hub
+datasets
+xgboost
+
+# Optional model comparisons used in the notebook
+lightgbm
+catboost
+tensorflow

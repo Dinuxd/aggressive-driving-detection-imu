@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML data and generated artifacts
+data/
+dataset/
+datasets/
+raw/
+processed/
+outputs/
+output/
+runs/
+logs/
+catboost_info/
+reports/figures/
+checkpoints/
+weights/
+artifacts/
+extreme_driving_non_media/
+
+# Trained model and binary artifacts
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.keras
+*.h5
+*.joblib
+*.pkl
+*.npy
+*.npz
+
+# Keep the final lightweight IMU classifier artifacts in this portfolio repo.
+!models/normal_vs_aggressive_imu3_best_model.joblib
+!models/normal_vs_aggressive_imu3_scaler.joblib
+!models/normal_vs_aggressive_imu3_tabular_scaler.joblib
+
+# Large media datasets
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
